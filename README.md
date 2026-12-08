@@ -4,7 +4,7 @@
 
 I run research computing at UC Riverside: the cloud, cluster, storage, security and AI services behind about 1,000 researchers in 22 colleges and schools. I lead it as an executive and I still build it, now with a team of AI agents working under written specs, test gates and human approval.
 
-[Website and CV](https://charles-forsyth.github.io/) | [LinkedIn](https://www.linkedin.com/in/charles-forsyth-73643319/) | [AI + HPC Field Manual](https://charles-forsyth.github.io/handbook/) | [Field Notes](https://charles-forsyth.github.io/papers/) | [Citable software (DOIs)](https://charles-forsyth.github.io/software/) | [ORCID](https://orcid.org/0000-0003-4872-0296)
+[Website and CV](https://charles-forsyth.github.io/) | [LinkedIn](https://www.linkedin.com/in/chuckforsyth/) | [AI + HPC Field Manual](https://charles-forsyth.github.io/handbook/) | [Field Notes (12 reports)](https://charles-forsyth.github.io/papers/) | [Citable software (DOIs)](https://charles-forsyth.github.io/software/) | [ORCID](https://orcid.org/0000-0003-4872-0296)
 
 ---
 
@@ -19,6 +19,8 @@ I run research computing at UC Riverside: the cloud, cluster, storage, security 
 | **[Skywalker](https://github.com/charles-forsyth/Skywalker)** | Audit engine for UCR's research cloud: scans hundreds of Google Cloud projects for security risk, idle resources and AI spend; also a read-only MCP server. |
 | **[UCR-HPC-Job-Gallery](https://github.com/charles-forsyth/UCR-HPC-Job-Gallery)** | 49 tested Slurm workflows across seven colleges and schools, from AlphaFold to the social sciences, with the index and gallery generated from the scripts. |
 | **[squad-manager](https://github.com/charles-forsyth/squad-manager)** | Directed Agentic Engineering: squads of specialized AI agents (architect, test writer, DevOps, developer, security gatekeeper, user acceptance) that design, build, test and release software. |
+| **[tpu-time-to-science](https://github.com/charles-forsyth/tpu-time-to-science)** | Empirical Roofline, OpenXLA compiler and cost benchmarks across NVIDIA V100, L4, Cloud TPU v5e and TPU v6e Trillium on a campus Slurm cluster ([interactive lab](https://charles-forsyth.github.io/tpu-time-to-science/), Zenodo DOI). |
+| **[jev-decision-wall](https://github.com/charles-forsyth/jev-decision-wall)** | Independent open-source experiment (not affiliated with TypeSafe): ask 200 small yes/no questions at once via TypeSafe's Jev model and render a live heatmap in ~150-300 ms ([live demo](https://charles-forsyth.github.io/jev-decision-wall/)). |
 | **[TPU-Demos](https://github.com/charles-forsyth/TPU-Demos)** | JAX/Flax demos for science disciplines on Google Cloud TPU v5e. |
 | **[ClusterWand](https://github.com/UCR-Research-Computing/clusterwand)** | The public fork of ursa-bifrost: the same safe, typed MCP tools for any Slurm cluster over your own SSH login. |
 | **[Telescope](https://github.com/charles-forsyth/telescope)** | Read-only Mac app for a research cloud fleet: spend, budgets, access and exposure, by way of the Skywalker MCP server. |
@@ -26,10 +28,21 @@ I run research computing at UC Riverside: the cloud, cluster, storage, security 
 | **[Mirage](https://github.com/charles-forsyth/mirage)** | Orchestrates AI image, video, voice and music tools into finished videos and audio shows. |
 | **[gemini-video-analyzer](https://github.com/UCR-Research-Computing/gemini-video-analyzer)** | Multimodal video analysis of research footage with Gemini. |
 | **[rds-cli](https://github.com/UCR-Research-Computing/rds-cli)** | Command-line client for UCR's CephRDS petabyte research storage. |
+| **[Atmos](https://github.com/charles-forsyth/atmos)** | Weather intelligence CLI powered by Google Maps Weather API and Gemini (forecasts, alerts, ASCII charts, astronomy). |
 
-Every public tool here has a Zenodo DOI; the full list is on the [Citable software](https://charles-forsyth.github.io/software/) page.
+Tagged releases are archived on Zenodo with DOIs; the full list is on the [Citable software](https://charles-forsyth.github.io/software/) page, and 12 technical reports (9 with Zenodo DOIs) live under [Field Notes](https://charles-forsyth.github.io/papers/).
 
-Private or internal: **Nexus**, the research relationship knowledge graph and OAuth MCP server Research Computing runs on (972 researchers, 176 cloud projects); the **UCR AI Gateway**, one governed endpoint to Gemini, Claude and open models with per-lab budgets; the **Ursa Major** elastic Slurm cluster on Google Cloud.
+Private or internal: **Nexus**, the research relationship knowledge graph and OAuth MCP server Research Computing runs on (943 researchers, 176 cloud projects); the **UCR AI Gateway**, one governed endpoint to Gemini, Claude and open models with per-lab budgets; the **Ursa Major** elastic Slurm cluster on Google Cloud; and a **3D Gaussian Splatting (3DGS)** reconstruction and Cesium 3D Tiles stack on Ursa Major V100 GPUs.
+
+---
+
+## 3D, games and creative builds
+
+| Project | What it does |
+| :--- | :--- |
+| **[Ironwake](https://github.com/charles-forsyth/ironwake)** | Steampunk naval sailing game in Unreal Engine 5.8 ([showcase](https://charles-forsyth.github.io/ironwake/): 18 web GLBs, 25-sound mixer, live Kelvin wake lab). |
+| **[Skyjoust](https://github.com/charles-forsyth/skyjoust)** | Open-source 2.5D aerial jousting game in Godot 4.7 Forward+ ([WebGL 3D showcase and soundboard](https://charles-forsyth.github.io/skyjoust/)). |
+| **[Back on the Broomstick](https://github.com/charles-forsyth/backonthebroomstick)** | Jekyll episode archive website ([live site](https://charles-forsyth.github.io/backonthebroomstick/)) alongside an offline-first Android companion app, MCP transcript archive and multitrack audio studio. |
 
 ---
 
